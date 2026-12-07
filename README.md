@@ -10,7 +10,7 @@ A simple **Machine learning + Flask** web application that predicts heart diseas
 - Deployed on Render  <br>
 
 ## 🧠 Tech Stack <br>
-- **Backend:** Python, Flask  <br>
+- **Backend:** Python, Flask...  <br>
 - **Frontend:** HTML, CSS, Bootstrap, JavaScript  <br>
 - **Machine Learning:** scikit-learn, pandas, numpy <br> 
 - **Model:** Logistic Regression  <br>
