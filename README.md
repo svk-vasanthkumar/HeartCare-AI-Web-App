@@ -1,6 +1,6 @@
 # 🩺 HeartCare AI – Disease Prediction Web App <br>
 
-A simple **machine learning + Flask** web application that predicts heart disease based on user medical details. <br>
+A simple **Machine learning + Flask** web application that predicts heart disease based on user medical details. <br>
 
 ## 🚀 Features <br>
 - User-friendly and responsive web interface  <br>
